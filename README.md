@@ -7,6 +7,7 @@
 | [0049-group-anagrams](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0136-single-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
+| [0169-majority-element](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0200-number-of-islands](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0240-search-a-2d-matrix-ii](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
@@ -22,6 +23,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0169-majority-element](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
@@ -35,6 +37,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0169-majority-element](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -120,6 +123,7 @@
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0240-search-a-2d-matrix-ii](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
@@ -150,9 +154,14 @@
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
