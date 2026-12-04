@@ -29,6 +29,7 @@
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0125-valid-palindrome](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
+| [0412-fizz-buzz](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -98,6 +99,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0007-reverse-integer/) | Medium |
+| [0412-fizz-buzz](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [0509-fibonacci-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
@@ -142,6 +144,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0412-fizz-buzz](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
