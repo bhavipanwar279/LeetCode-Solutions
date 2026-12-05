@@ -18,3 +18,5 @@ public:
 
     }
 };
+// steps is making fibonacci series 
+// imp:we are returning b integer bcoz b is storing the no of ways for the nth steps at last 
