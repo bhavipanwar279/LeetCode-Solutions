@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0066-plus-one](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0066-plus-one/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0136-single-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
@@ -103,6 +104,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0007-reverse-integer/) | Medium |
+| [0066-plus-one](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0066-plus-one/) | Easy |
 | [0412-fizz-buzz](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [0509-fibonacci-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
