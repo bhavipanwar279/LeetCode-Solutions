@@ -123,6 +123,7 @@
 | [0066-plus-one](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0231-power-of-two](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
+| [0263-ugly-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0412-fizz-buzz](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [0509-fibonacci-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
