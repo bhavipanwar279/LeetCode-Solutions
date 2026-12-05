@@ -15,3 +15,5 @@ public:
       return -1;
     }
 };
+
+// indexing 26 elements ki hai thennn s[i] se character ki ascii value aayegi then 'a' ==97 tab aayega a=0 b=1 c=3 mtlb ki 0 ki fruency =a ki frequency and bfrequcny =1 frequency;
