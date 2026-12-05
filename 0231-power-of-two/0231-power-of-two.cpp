@@ -13,3 +13,5 @@ public:
         return false;
     }
 };
+
+// log2(n) can return decimal values so we stored that in double and later if its converted in integer means that power of two 
