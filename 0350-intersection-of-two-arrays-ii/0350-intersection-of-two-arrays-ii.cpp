@@ -15,3 +15,5 @@ public:
         return ans;
     }
 };
+
+// condition me s[x]>0 isiliye likha h kyuki 0 se frq -1 hone k baad bhi chal rha tha 
