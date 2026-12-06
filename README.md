@@ -123,6 +123,7 @@
 | [0066-plus-one](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0231-power-of-two](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
+| [0258-add-digits](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0412-fizz-buzz](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
@@ -174,6 +175,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0258-add-digits/) | Easy |
 | [0412-fizz-buzz](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 ## Counting
@@ -196,4 +198,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0258-add-digits](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0258-add-digits/) | Easy |
 <!---LeetCode Topics End-->
