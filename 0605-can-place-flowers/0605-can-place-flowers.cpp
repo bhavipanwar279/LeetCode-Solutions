@@ -4,6 +4,7 @@ public:
 
         int m = flowerbed.size();
         if (n==0) return true;
+        // if idhar mention nahi kiya tab nnegative me chla jayega 
 
         for(int i = 0; i < m; i++) {
 
@@ -18,7 +19,7 @@ public:
                 }
             }
 
-            if(abs(n) == 0) {
+            if(n == 0) {
                 return true;
             }
         }
