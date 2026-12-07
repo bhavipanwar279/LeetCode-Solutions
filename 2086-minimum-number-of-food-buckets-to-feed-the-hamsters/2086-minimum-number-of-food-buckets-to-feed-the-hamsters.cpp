@@ -25,5 +25,10 @@ public:
     }
     return count;
     }
-
 };
+//  traverse i<n and ya to we encounter hamster else i++
+
+// when we encounter a hamster tab 3 possibility hai ya to space bich me hoga isi se hum deal krlege  do hamsters ke liye if any i=i+3 krke agar 
+
+//  2nd vo space hamster ke phle (left) toh nahi hai .....1st possibility se vo deal nahi kr payege jisme hamster h..h hai 
+
