@@ -1,0 +1,31 @@
+class Solution {
+public:
+    bool canPlaceFlowers(vector<int>& flowerbed, int n) {
+
+        int m = flowerbed.size();
+        if (n==0) return true;
+
+        for(int i = 0; i < m; i++) {
+
+            if(flowerbed[i] == 0) {
+
+                if((i == 0 || flowerbed[i-1] == 0) &&
+                   (i == m-1 || flowerbed[i+1] == 0)) {
+
+                    flowerbed[i] = 1;
+                    n--;
+
+                }
+            }
+
+            if(abs(n) == 0) {
+                return true;
+            }
+        }
+
+        return false;
+    }
+};
+// 0 par lga skte h flower until and unless uske adjacent me nahi hai 
+// left + deal with first position 
+// right + deal with last position
