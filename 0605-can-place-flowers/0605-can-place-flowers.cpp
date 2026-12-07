@@ -4,7 +4,7 @@ public:
 
         int m = flowerbed.size();
         if (n==0) return true;
-        // if idhar mention nahi kiya tab nnegative me chla jayega 
+        // if idhar mention nahi kiya tab nnegative me chla jayega even when jab humko koi flower lgana hi nahi hai 
 
         for(int i = 0; i < m; i++) {
 
