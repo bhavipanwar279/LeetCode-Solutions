@@ -21,14 +21,11 @@ public:
             long long diff=abs(lavg-ravg);
 
             // ith index ka avgdiff ko compare krege already min diff se 
-            // if minimum hua tab usko ans me uska index
+            // if minimum hua tab  ans me uska index
             if(diff<mindiff){
                 mindiff=diff;
                 ans=i;
             }
-
-
-
         }
 
        return ans; 
