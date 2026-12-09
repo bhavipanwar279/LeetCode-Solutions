@@ -27,6 +27,7 @@
 | [1920-build-array-from-permutation](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 | [2256-minimum-average-difference](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2270-number-of-ways-to-split-array](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2270-number-of-ways-to-split-array/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -38,6 +39,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -46,6 +48,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -214,4 +217,8 @@
 | ------- | ------- |
 | [0605-can-place-flowers](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0605-can-place-flowers/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2301-match-substring-after-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 <!---LeetCode Topics End-->
