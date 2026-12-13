@@ -48,6 +48,7 @@
 | [0125-valid-palindrome](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3983-subsequence-after-one-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
