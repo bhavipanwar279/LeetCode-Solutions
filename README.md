@@ -25,6 +25,7 @@
 | [1672-richest-customer-wealth](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [1920-build-array-from-permutation](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1920-build-array-from-permutation/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2256-minimum-average-difference](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2270-number-of-ways-to-split-array](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -90,12 +91,14 @@
 | [0200-number-of-islands](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0695-max-area-of-island](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0695-max-area-of-island](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -123,6 +126,7 @@
 | [0695-max-area-of-island](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1901-find-a-peak-element-ii/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
