@@ -29,6 +29,7 @@
 | [2256-minimum-average-difference](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2270-number-of-ways-to-split-array](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Hash Table
@@ -135,6 +136,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2270-number-of-ways-to-split-array](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2270-number-of-ways-to-split-array/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -157,6 +159,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0509-fibonacci-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -234,4 +237,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2301-match-substring-after-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
