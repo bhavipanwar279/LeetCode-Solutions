@@ -27,6 +27,7 @@
 | [1920-build-array-from-permutation](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2270-number-of-ways-to-split-array](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -244,4 +245,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 <!---LeetCode Topics End-->
