@@ -46,6 +46,7 @@
 | [1346-check-if-n-and-its-double-exist](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -57,6 +58,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -67,6 +69,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -213,6 +216,7 @@
 | [0169-majority-element](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -236,6 +240,7 @@
 | ------- | ------- |
 | [0605-can-place-flowers](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0605-can-place-flowers/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
