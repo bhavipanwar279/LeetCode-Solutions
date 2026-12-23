@@ -45,6 +45,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## String
@@ -57,6 +58,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
@@ -166,6 +168,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0509-fibonacci-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Recursion
