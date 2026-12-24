@@ -156,6 +156,7 @@
 | [0258-add-digits](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0412-fizz-buzz](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [0509-fibonacci-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -261,4 +262,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
