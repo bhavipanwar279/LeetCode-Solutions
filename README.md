@@ -100,6 +100,7 @@
 | ------- | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0200-number-of-islands](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0695-max-area-of-island](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -107,6 +108,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0695-max-area-of-island](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -159,6 +161,7 @@
 | [0319-bulb-switcher](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0412-fizz-buzz](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [0509-fibonacci-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -227,6 +230,7 @@
 | [0136-single-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
 | [0231-power-of-two](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
