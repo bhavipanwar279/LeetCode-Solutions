@@ -63,6 +63,7 @@
 | [2262-total-appeal-of-a-string](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -168,6 +169,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3894-traffic-signal-color](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -221,6 +223,7 @@
 | [0412-fizz-buzz](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
