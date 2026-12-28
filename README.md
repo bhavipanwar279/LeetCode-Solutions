@@ -35,6 +35,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -152,6 +153,7 @@
 | [2256-minimum-average-difference](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2270-number-of-ways-to-split-array](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
