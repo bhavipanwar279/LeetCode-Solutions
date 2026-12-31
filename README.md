@@ -131,6 +131,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0785-is-graph-bipartite](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bhavipanwar279/LeetCode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Graph Coloring
 | Problem Name | Difficulty |
